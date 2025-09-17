@@ -1,0 +1,21 @@
+# Build directories
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+build_env/
+
+# Spec files
+*.spec
+
+# Logs
+*.log

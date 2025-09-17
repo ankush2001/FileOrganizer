@@ -1,0 +1,4 @@
+([('File Organizer',
+   '/Users/ankushchoudhary/Documents/New Project /FileOrganizer/dist/File '
+   'Organizer',
+   'EXECUTABLE')],)
