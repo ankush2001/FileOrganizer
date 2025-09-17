@@ -3,8 +3,6 @@ import shutil
 import tkinter as tk
 from tkinter import filedialog, messagebox, scrolledtext
 from tkinter import ttk
-from PIL import Image
-import imagehash
 from collections import defaultdict
 import re
 import subprocess
